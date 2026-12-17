@@ -1,0 +1,45 @@
+{
+  "name": "zettlr-green",
+  "displayName": "Zettlr Green",
+  "description": "Two independent Zettlr-inspired light themes for writing and code. Green accents, readable guides and distinct pane borders. 清晰分隔线与柔和绿两款浅色主题。",
+  "version": "1.0.0",
+  "publisher": "zak-green",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oooooranger/zettlr-green.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "light",
+    "green",
+    "markdown",
+    "writing",
+    "latex",
+    "zettlr"
+  ],
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#e6f2eb",
+    "theme": "light"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Zettlr Green",
+        "uiTheme": "vs",
+        "path": "./themes/green.json"
+      },
+      {
+        "label": "Zettlr Green Soft",
+        "uiTheme": "vs",
+        "path": "./themes/soft.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+.git/**
+.gitignore
+.vscode/**
+.vscodeignore
+*.vsix
+assets/*.svg
+scripts/**
+node_modules/**
